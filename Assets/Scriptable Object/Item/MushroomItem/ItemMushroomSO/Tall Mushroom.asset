@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ec2f1bd7bfa37a046a6169d5d70bda5c, type: 3}
+  m_Name: Tall Mushroom
+  m_EditorClassIdentifier: Assembly-CSharp::ItemSO
+  itemName: Tall Mushroom
+  itemDescription: A tall mushroom, it was planted by the Witch
+  itemImage: {fileID: -73465400, guid: f0e17b9685c0849428ea4f362152bba2, type: 3}
+  isStackable: 1
+  maxStackable: 9

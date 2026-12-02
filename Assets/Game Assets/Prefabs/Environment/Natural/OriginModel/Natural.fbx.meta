@@ -1,0 +1,370 @@
+fileFormatVersion: 2
+guid: b7fa258a4fb83544eaf8a0a553891e1a
+ModelImporter:
+  serializedVersion: 24200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: BodyColorA
+    second: {fileID: 2100000, guid: adfe93f1114f697409b4c2fe503da895, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: BodyFlower
+    second: {fileID: 2100000, guid: 61a203fb3662be4448417cd5cb4059f0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: BodyMushroomA
+    second: {fileID: 2100000, guid: b2714078ab61f0440a3d0ce150e1ca4f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: BodyOFFlower
+    second: {fileID: 2100000, guid: 3d51d23d3be7e5d408c06d3fda3db3f2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: BodyPineTreeA
+    second: {fileID: 2100000, guid: d41b9f87c81e7584b9a1217d7d5f735d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: BodyYoungTree
+    second: {fileID: 2100000, guid: b17c54e40e765b74e9825b6ebc7a9ad0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: BushA
+    second: {fileID: 2100000, guid: fefb46d14da7bab4bbb94348926baf10, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: BushB
+    second: {fileID: 2100000, guid: 2b29589be21751448b4b0d1fbf11b4f9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Dead_treeA
+    second: {fileID: 2100000, guid: db690cce14f118b48b03329afc6e1a3e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: FallenLeaf
+    second: {fileID: 2100000, guid: 50353c1dc20ea20419792598e9858675, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: FernA
+    second: {fileID: 2100000, guid: 7a2b192395b5bcc44953ee0f21a3d8d8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: FernB
+    second: {fileID: 2100000, guid: 5e2d1d0da51b1b64e91a539472f924eb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: FernC
+    second: {fileID: 2100000, guid: b14bcf5ba4be80540818bba0bc1a3820, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: FernForPineForest
+    second: {fileID: 2100000, guid: 099ca9871c1f4414bb78e4e337207e2a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: FingerMushroom
+    second: {fileID: 2100000, guid: 5225895433cd1514aa4d37f4818c0e5d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Flax
+    second: {fileID: 2100000, guid: 5cb4bdc9e2ae23249afcb782dc013238, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: FlowerA
+    second: {fileID: 2100000, guid: 348f87a8657307140be73684cab6cce9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: FlowerB
+    second: {fileID: 2100000, guid: 7f03eff2f76dbed46ac2842370132b26, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: FlowerB.001
+    second: {fileID: 2100000, guid: 7ab385cbb8d90db448e276ddc60e6860, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: FlowerC
+    second: {fileID: 2100000, guid: 0588d9f0533e4894e87b5b0a3fb06b8c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GrassA
+    second: {fileID: 2100000, guid: 4efcb9c91c190674e92e6930290fd2ab, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GrassB
+    second: {fileID: 2100000, guid: 7ecb44aa4dcb463409a44e98670d150b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GrassOfFlower
+    second: {fileID: 2100000, guid: c3e53fbf83759d849b4dd8b99678b8e5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Leaf
+    second: {fileID: 2100000, guid: b03a906de6243d742913e0c17c9f4c8a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: LeafColorA
+    second: {fileID: 2100000, guid: 221e93eee7473514d99f445714de4c32, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: LeafColorB
+    second: {fileID: 2100000, guid: 59d149a68104ea74188a69ce1e1dd040, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: LeafofPineTreeA
+    second: {fileID: 2100000, guid: 9e29aab4c1e8cb24b98155bf4493b945, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: LeafofPineTreeB
+    second: {fileID: 2100000, guid: 3a9ce6af5d97fb44c9c63bb33d0d068c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: LeafofPineTreeC
+    second: {fileID: 2100000, guid: 3a834439ace74ec459353a449b07ab9b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MainGrassA
+    second: {fileID: 2100000, guid: d0e6f5468e6cbf646b6834d95e2482b1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MainGrassB
+    second: {fileID: 2100000, guid: 6057fbc50de3ccb44b8f6343e8e87e0c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MainGrassC
+    second: {fileID: 2100000, guid: 04fbf509059626c43b4f572ce33eefe0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MushroomA
+    second: {fileID: 2100000, guid: ab74d76923975794e9452aef7713de69, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MushroomB
+    second: {fileID: 2100000, guid: 4f1dd5528354e3a4399ff7c62bd9d021, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MushroomC
+    second: {fileID: 2100000, guid: 88623537c1c7dd546b0df102d464c951, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MushroomD
+    second: {fileID: 2100000, guid: 7fc064758cf873d4f9b4149be5fec5de, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mushroom_In_Tree_HollowA
+    second: {fileID: 2100000, guid: 278a5856aaf367641a8c914a0dbdb2c1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mushroom_In_Tree_HollowB
+    second: {fileID: 2100000, guid: 3217a1b86af3d1249b8976fe94d770a8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PistilFlowerA
+    second: {fileID: 2100000, guid: 7774d71a44830604fa4ae2ae8532bb39, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PistilFlowerB
+    second: {fileID: 2100000, guid: fc382f99273c5c647809e4105cfce40e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PistilFlowerC
+    second: {fileID: 2100000, guid: c2be4bac08db6b748a6b2f8e1f8fae04, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PistilFlowerC.002
+    second: {fileID: 2100000, guid: 60b11d7da67594a4289846e66d10ec2a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Tree hollowA
+    second: {fileID: 2100000, guid: 1b7e4e15fdabfb848abae9c124906118, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Tree hollowB
+    second: {fileID: 2100000, guid: 59bccbed75f4965498ab2b0d6a7f4e3d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Tree hollow_coreA
+    second: {fileID: 2100000, guid: a8a21296db6ad0c42bf27db80c9e5f59, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Tree hollow_coreB
+    second: {fileID: 2100000, guid: bb875f25aaeff3849b82eae16142c38c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: TreeStump
+    second: {fileID: 2100000, guid: 0253768709ddfa442a55db6460107ff7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: TreeStumpB
+    second: {fileID: 2100000, guid: 53c4cc042cf921c4790587c1bcf87892, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: TreeStump_Core
+    second: {fileID: 2100000, guid: 374a1612a9f1c274b92b2712c1a4197a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: TreeStump_CoreB
+    second: {fileID: 2100000, guid: 46352b5d18fcb0c48be4200764980eb0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: young_leafA
+    second: {fileID: 2100000, guid: 83d6d3973ceff2246aef08a3295ba4a6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: young_leafB
+    second: {fileID: 2100000, guid: 3249d8fa3a1fc2241a0fd94521b5caf9, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 1
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

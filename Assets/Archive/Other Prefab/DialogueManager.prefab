@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6982541244043283267
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4756665456627661483}
+  - component: {fileID: 4493003645493732185}
+  m_Layer: 0
+  m_Name: DialogueManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4756665456627661483
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6982541244043283267}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1125.4614, y: 183.32713, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4493003645493732185
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6982541244043283267}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66630b66897142b42bc535ceec356309, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueManager
+  dialogueManager: {fileID: 0}
+  imageCharacter: {fileID: 0}
+  nameChar: {fileID: 0}
+  contentDia: {fileID: 0}
+  _nameChar:
+  - Tuan
+  - Ngoc
+  _imageCharacter:
+  - {fileID: 84757956, guid: 479f20c3561f03448b143dd3fe2b6e3b, type: 3}
+  - {fileID: 675303075, guid: 7dd963bb44b91634c96bc68de5f3f905, type: 3}
+  firstDialogue:
+  - 'xin chao '
+  - chao
+  - 'm la ai '
+  - t la Ngoc
+  firstSpeaker: 00000000010000000000000001000000
+  secondDialogue:
+  - 'di xung quanh kham pha di '
+  - ok
+  secondSpeaker: 0100000000000000
